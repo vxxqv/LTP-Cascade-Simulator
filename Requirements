@@ -1,0 +1,2 @@
+Run this in your terminal to install tellurium, matplotlib and numpy before running the code:
+pip install tellurium matplotlib numpy 
