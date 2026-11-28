@@ -15,17 +15,23 @@ This model follows how a short high-frequency stimulation pulse can trigger glut
 - AMPA receptor insertion into the postsynaptic membrane
 - A plotted 3-panel figure showing input, kinase activation, and LTP expression over time
 
-## File structure
+## Install and run
 
-```text
-LTP-Cascade-Simulator/
-├── LTP-Simulation.py
-├── LTP-Simulation-Figure.png
-└── Requirements
+From the repository root, install the Python dependencies and run the example.
 
-## Run locally
+```bash
+python -m pip install tellurium matplotlib numpy
+python LTP-Simulation.py
+```
 
-Install Tellurium and Matplotlib with `python -m pip install tellurium matplotlib`. Run `python LTP-Simulation.py` and compare with the [saved example figure](LTP-Simulation-Figure.png).
+## Example output
+
+The script opens a three-panel Matplotlib window. The first panel shows the input and calcium response, the second shows kinase activity, and the third shows the simulated potentiation over time. The repository includes a [saved example figure](LTP-Simulation-Figure.png) for viewing without running Python.
+
+## Repository files
+
+- [LTP-Simulation.py](LTP-Simulation.py) defines the model, runs it, and opens the plot.
+- [Requirements](Requirements) records the dependencies.
 
 ## License
 
