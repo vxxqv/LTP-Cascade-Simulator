@@ -17,21 +17,34 @@ This model follows how a short high-frequency stimulation pulse can trigger glut
 
 ## Install and run
 
-From the repository root, install the Python dependencies and run the example.
+The quickstart targets Windows and Linux on x86-64 with CPython 3.14. From the repository root, create a virtual environment and install the versions in [requirements.txt](requirements.txt).
 
-```bash
-python -m pip install tellurium matplotlib numpy
-python LTP-Simulation.py
+```powershell
+py -3.14 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --only-binary=:all: -r requirements.txt
+.\.venv\Scripts\python.exe LTP-Simulation.py --output ltp.png
 ```
+
+```sh
+python3.14 -m venv .venv
+.venv/bin/python -m pip install --only-binary=:all: -r requirements.txt
+.venv/bin/python LTP-Simulation.py --output ltp.png
+```
+
+Open `ltp.png` to see the three-panel result. The save command runs without a display. Omit `--output ltp.png` to open the original interactive plot on a desktop. Use `--help` to see the command options.
 
 ## Example output
 
-The script opens a three-panel Matplotlib window. The first panel shows the input and calcium response, the second shows kinase activity, and the third shows the simulated potentiation over time. The repository includes a [saved example figure](LTP-Simulation-Figure.png) for viewing without running Python.
+The first panel shows the input and calcium response, the second shows kinase activity, and the third shows the simulated potentiation over time. The repository includes a [saved example figure](LTP-Simulation-Figure.png) for viewing without running Python.
+
+## Verify the example
+
+In a terminal using the same virtual environment, run `python -m unittest discover -s tests -v`. The checks run the headless command and compare numerical checkpoints with the original 2,000-row example.
 
 ## Repository files
 
-- [LTP-Simulation.py](LTP-Simulation.py) defines the model, runs it, and opens the plot.
-- [Requirements](Requirements) records the dependencies.
+- [LTP-Simulation.py](LTP-Simulation.py) defines the model, runs it, and displays or saves the plot.
+- [requirements.txt](requirements.txt) records the dependency versions.
 
 ## License
 
