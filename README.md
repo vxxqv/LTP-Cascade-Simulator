@@ -65,6 +65,7 @@ The tested Tellurium installation pulls in PhraSED-ML 1.3.0. The Windows wheel u
 
 - [LTP-Simulation.py](LTP-Simulation.py) defines the model, runs it, and displays or saves the plot.
 - [requirements.txt](requirements.txt) records the dependency versions.
+- [SECURITY.md](SECURITY.md) explains how to report a security issue privately.
 
 ## License
 
