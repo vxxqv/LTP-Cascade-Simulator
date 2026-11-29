@@ -1,2 +1,2 @@
-Run this in your terminal to install tellurium, matplotlib and numpy before running the code:
-pip install tellurium matplotlib numpy 
+See requirements.txt for the versions used by the example.
+Install them with: python -m pip install -r requirements.txt

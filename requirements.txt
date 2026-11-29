@@ -1,0 +1,7 @@
+tellurium==2.2.13.1
+libroadrunner==2.11.0
+antimony==3.3.0
+matplotlib==3.11.2
+numpy==2.5.5
+# Tellurium imports six but does not declare it as a dependency.
+six==1.17.0
