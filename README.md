@@ -41,6 +41,10 @@ The first panel shows the input and calcium response, the second shows kinase ac
 
 In a terminal using the same virtual environment, run `python -m unittest discover -s tests -v`. The checks run the headless command and compare numerical checkpoints with the original 2,000-row example.
 
+### Dependency metadata
+
+The tested Tellurium installation pulls in [PhraSED-ML 1.3.0](https://pypi.org/project/phrasedml/1.3.0/). The Windows wheel uses a generic Python 3 filename, while its internal metadata declares a CPython 3.9 tag. On Windows with CPython 3.14, `python -m pip check` therefore reports `phrasedml 1.3.0 is not supported on this platform`. The simulator smoke tests exercise the Antimony and libRoadRunner path used by this quickstart.
+
 ## Repository files
 
 - [LTP-Simulation.py](LTP-Simulation.py) defines the model, runs it, and displays or saves the plot.
