@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.1 - 2026-11-29
 
 - Save the bundled simulation as a PNG on a machine without a display with `--output`.
 - Record the simulation and plotting versions in `requirements.txt` and add Linux and Windows smoke checks.
